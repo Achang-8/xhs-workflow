@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书工作流"
+  short_description: "提供一份逐字稿，依次生成小红书发布短文和整套风格统一的图文配图"
+  default_prompt: "使用 $xhs-workflow，把我的逐字稿改写成小红书短文，并制作一套五张配图。"
